@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Quản lý suất chiếu - Quản trị</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div id="shell">
+  <div class="panel">
+    <form class="filters" id="filter">
+      <label>Phim<select class="input" name="movie_id"></select></label>
+      <label>Phòng<select class="input" name="room"><option value="">Tất cả</option></select></label>
+      <label>Ngày chiếu<input class="input" type="date" name="date"></label>
+      <label>Thời gian<select class="input" name="when"><option value="all">Tất cả</option><option value="upcoming">Sắp chiếu</option><option value="past">Đã chiếu</option></select></label>
+      <button class="btn btn-outline" type="submit">Lọc</button>
+      <span style="flex:1"></span>
+      <button class="btn btn-primary" type="button" id="add">Thêm suất chiếu</button>
+    </form>
+    <div id="msg" style="padding:0 18px"></div>
+    <div class="table-wrap"><table class="table">
+      <thead><tr><th>#</th><th>Phim</th><th>Phòng</th><th>Bắt đầu</th><th>Kết thúc</th><th class="num">Đã bán</th><th>Trạng thái</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div class="table-foot"><span id="count"></span><div class="pagination" id="pages"></div></div>
+  </div>
+  <dialog class="modal" id="dlg">
+    <form id="st-form" method="dialog">
+      <div class="modal-head"><h3 id="dlg-title">Thêm suất chiếu</h3><button class="close-x" type="button" data-close>Đóng</button></div>
+      <div class="modal-body">
+        <div id="form-msg"></div>
+        <div class="field"><label>Phim</label><select class="input" name="movie_id" required></select></div>
+        <div class="row-2">
+          <div class="field"><label>Phòng chiếu</label><select class="input" name="room_code" required></select></div>
+          <div class="field"><label>Giờ bắt đầu (giờ Việt Nam)</label><input class="input" type="datetime-local" name="start_time" required></div>
+        </div>
+        <p class="hint">Hệ thống tự kiểm tra trùng lịch: hai suất trong cùng phòng phải cách nhau ít nhất 15 phút sau khi phim trước kết thúc.</p>
+      </div>
+      <div class="modal-foot"><button class="btn btn-outline" type="button" data-close>Hủy</button><button class="btn btn-primary" type="submit" value="save">Lưu</button></div>
+    </form>
+  </dialog>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+<script>adminLayout("showtimes", "Quản lý suất chiếu");</script>
+<script src="../js/admin-showtimes.js"></script>
+</body>
+</html>

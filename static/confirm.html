@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Xác nhận đặt vé</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="breadcrumb" id="crumb"></div>
+    <div class="page-title"><div><h1>Xác nhận đặt vé</h1><p class="muted">Kiểm tra thông tin và nhập họ tên, số điện thoại để nhận vé.</p></div></div>
+    <div id="msg"></div>
+    <div class="booking-layout">
+      <div class="card"><div class="card-body">
+        <h3>Thông tin khách hàng</h3>
+        <form id="booking-form" novalidate>
+          <div class="field"><label for="name">Họ và tên</label><input class="input" id="name" maxlength="100" autocomplete="name" required><span class="hint">Từ 1 đến 100 ký tự.</span></div>
+          <div class="field"><label for="phone">Số điện thoại</label><input class="input" id="phone" inputmode="numeric" maxlength="10" autocomplete="tel" required><span class="hint">Gồm 10 chữ số, bắt đầu bằng số 0. Dùng để tra cứu vé.</span></div>
+          <div id="form-msg"></div>
+          <div class="toolbar"><a class="btn btn-outline" id="back" href="#">Chọn lại ghế</a><button class="btn btn-primary btn-lg" id="submit" type="submit">Xác nhận đặt vé</button></div>
+        </form>
+      </div></div>
+      <aside class="card sticky"><div class="card-body">
+        <div class="countdown hidden" id="countdown"><span>Thời gian giữ ghế</span><strong id="countdown-time">05:00</strong></div>
+        <div id="summary"></div>
+      </div></aside>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script>renderLayout("showtimes");</script>
+  <script src="js/confirm.js"></script>
+</body>
+</html>

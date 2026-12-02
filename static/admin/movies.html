@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Quản lý phim - Quản trị</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div id="shell">
+  <div class="panel">
+    <form class="filters" id="filter">
+      <input class="input grow" name="q" placeholder="Tìm theo tên phim">
+      <select class="input" name="genre"><option value="">Tất cả thể loại</option></select>
+      <button class="btn btn-outline" type="submit">Lọc</button>
+      <span style="flex:1"></span>
+      <button class="btn btn-primary" type="button" id="add">Thêm phim</button>
+    </form>
+    <div id="msg" style="padding:0 18px"></div>
+    <div class="table-wrap"><table class="table">
+      <thead><tr><th>Poster</th><th>Tên phim</th><th>Thể loại</th><th class="num">Thời lượng</th><th class="num">Suất chiếu</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div class="table-foot"><span id="count"></span><div class="pagination" id="pages"></div></div>
+  </div>
+  <dialog class="modal" id="dlg">
+    <form id="movie-form" method="dialog">
+      <div class="modal-head"><h3 id="dlg-title">Thêm phim</h3><button class="close-x" type="button" data-close>Đóng</button></div>
+      <div class="modal-body">
+        <div id="form-msg"></div>
+        <div class="field"><label>Tên phim</label><input class="input" name="title" maxlength="200" required></div>
+        <div class="row-2">
+          <div class="field"><label>Thể loại</label><input class="input" name="genre" placeholder="Hành động, Phiêu lưu" required></div>
+          <div class="field"><label>Thời lượng (phút)</label><input class="input" name="duration" type="number" min="1" max="600" required></div>
+        </div>
+        <div class="field"><label>Mô tả</label><textarea class="input" name="description" maxlength="5000"></textarea></div>
+        <div class="field"><label>Poster (đường dẫn)</label><input class="input" name="poster" placeholder="/posters/movie-1.svg hoặc https://..."></div>
+        <div class="field"><label>Hoặc tải ảnh lên (PNG, JPG, WEBP, tối đa 2 MB)</label><input class="input" type="file" id="poster-file" accept="image/png,image/jpeg,image/webp" style="padding-top:7px"></div>
+      </div>
+      <div class="modal-foot"><button class="btn btn-outline" type="button" data-close>Hủy</button><button class="btn btn-primary" type="submit" value="save">Lưu</button></div>
+    </form>
+  </dialog>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+<script>adminLayout("movies", "Quản lý phim");</script>
+<script src="../js/admin-movies.js"></script>
+</body>
+</html>

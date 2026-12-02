@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" width="300" height="450" font-family="Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#422006"/><stop offset="1" stop-color="#0b0b0f"/></linearGradient></defs>
+<rect width="300" height="450" fill="url(#g)"/>
+<rect x="28" y="60" width="48" height="4" fill="#f59e0b"/>
+<text x="28" y="100" font-size="13" letter-spacing="3" fill="#f59e0b">HÀI</text>
+<text x="28" y="228" font-size="36" font-weight="700" fill="#fff">Biệt Đội</text><text x="28" y="272" font-size="36" font-weight="700" fill="#fff">Bánh Mì</text>
+<text x="28" y="400" font-size="14" fill="#d1d5db">105 phút</text>
+<rect x="28" y="415" width="244" height="1" fill="#ffffff" opacity="0.25"/>
+</svg>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Bình luận và đánh giá - Quản trị</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div id="shell">
+  <div class="panel">
+    <form class="filters" id="filter">
+      <label class="grow">Tìm kiếm<input class="input" name="q" placeholder="Nội dung hoặc tên người bình luận"></label>
+      <label>Phim<select class="input" name="movie_id"></select></label>
+      <label>Số sao<select class="input" name="rating"><option value="">Tất cả</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+      <label>Trạng thái<select class="input" name="status"><option value="">Tất cả</option><option value="visible">Đang hiển thị</option><option value="hidden">Đã ẩn</option></select></label>
+      <button class="btn btn-outline" type="submit">Lọc</button>
+    </form>
+    <div id="msg" style="padding:0 18px"></div>
+    <div class="table-wrap"><table class="table">
+      <thead><tr><th>Phim</th><th>Người viết</th><th class="num">Sao</th><th style="width:40%">Nội dung</th><th>Trạng thái</th><th>Thời gian</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div class="table-foot"><span id="count"></span><div class="pagination" id="pages"></div></div>
+  </div>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+<script>adminLayout("comments", "Bình luận và đánh giá");</script>
+<script src="../js/admin-comments.js"></script>
+</body>
+</html>

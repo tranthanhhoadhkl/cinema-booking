@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Lịch chiếu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="breadcrumb" id="crumb"><a href="movies.html">Phim</a> / Lịch chiếu</div>
+    <div class="page-title"><div><h1 id="title">Lịch chiếu</h1><p class="muted">Chọn ngày và giờ chiếu. Suất đã bắt đầu không thể đặt vé.</p></div></div>
+    <div id="msg"></div>
+    <div class="date-tabs" id="dates"></div>
+    <div id="list"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script>renderLayout("showtimes");</script>
+  <script src="js/showtimes.js"></script>
+</body>
+</html>

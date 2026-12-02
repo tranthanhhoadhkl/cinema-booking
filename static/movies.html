@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Danh sách phim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="page-title"><div><h1>Danh sách phim</h1><p class="muted" id="result-count"></p></div></div>
+    <form class="toolbar" id="filter" style="margin-bottom:22px">
+      <input class="input" name="q" placeholder="Tìm theo tên phim" aria-label="Tên phim">
+      <select class="input" name="genre" aria-label="Thể loại" style="max-width:240px"><option value="">Tất cả thể loại</option></select>
+      <button class="btn btn-primary" type="submit">Tìm kiếm</button>
+    </form>
+    <div id="msg"></div>
+    <div id="movies" class="movie-grid"></div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script>renderLayout("movies");</script>
+  <script src="js/movies.js"></script>
+</body>
+</html>

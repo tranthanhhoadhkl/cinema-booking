@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Tỷ lệ lấp đầy - Quản trị</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div id="shell">
+  <div class="panel">
+    <form class="filters" id="filter">
+      <label>Từ ngày chiếu<input class="input" type="date" name="from"></label>
+      <label>Đến ngày chiếu<input class="input" type="date" name="to"></label>
+      <label>Phim<select class="input" name="movie_id"></select></label>
+      <label>Báo cáo theo<select class="input" name="group"><option value="movie">Phim</option><option value="showtime">Suất chiếu</option><option value="date">Ngày</option></select></label>
+      <button class="btn btn-primary" type="submit">Xem báo cáo</button>
+    </form>
+  </div>
+  <div id="msg"></div>
+  <div class="kpi-grid" id="kpis"></div>
+  <div class="panel" id="chart-panel"><div class="panel-head"><h2>So sánh tỷ lệ lấp đầy giữa các phim</h2></div><div class="panel-body" id="chart"></div></div>
+  <div class="panel"><div class="panel-head"><h2 id="table-title">Chi tiết</h2><span class="hint">Tỷ lệ lấp đầy = ghế đã bán / tổng ghế có thể bán x 100. Chỉ tính vé còn hiệu lực.</span></div>
+    <div class="table-wrap"><table class="table"><thead id="thead"></thead><tbody id="rows"></tbody></table></div></div>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+<script>adminLayout("occupancy", "Tỷ lệ lấp đầy");</script>
+<script src="../js/admin-occupancy.js"></script>
+</body>
+</html>

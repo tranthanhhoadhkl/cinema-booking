@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Tra cứu vé</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container" style="max-width:820px">
+    <div class="page-title"><div><h1>Tra cứu vé</h1><p class="muted">Tìm vé bằng mã vé hoặc số điện thoại đã dùng khi đặt.</p></div></div>
+    <div class="card"><div class="card-body">
+      <div class="tabs"><button class="active" data-tab="code">Theo mã vé</button><button data-tab="phone">Theo số điện thoại</button></div>
+      <form id="lookup-form" class="toolbar">
+        <input class="input" id="keyword" placeholder="Nhập mã vé gồm 8 ký tự" maxlength="10" required>
+        <button class="btn btn-primary" type="submit">Tra cứu</button>
+      </form>
+    </div></div>
+    <div id="msg" style="margin-top:18px"></div>
+    <div id="results" class="card hidden" style="margin-top:18px"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script>renderLayout("lookup");</script>
+  <script src="js/lookup.js"></script>
+</body>
+</html>

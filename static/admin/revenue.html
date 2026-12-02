@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Báo cáo doanh thu - Quản trị</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div id="shell">
+  <div class="panel">
+    <form class="filters" id="filter">
+      <label>Từ ngày<input class="input" type="date" name="from"></label>
+      <label>Đến ngày<input class="input" type="date" name="to"></label>
+      <label>Nhóm theo<select class="input" name="group"><option value="day">Ngày</option><option value="month">Tháng</option></select></label>
+      <button class="btn btn-primary" type="submit">Xem báo cáo</button>
+    </form>
+  </div>
+  <div id="msg"></div>
+  <div class="kpi-grid" id="kpis"></div>
+  <div class="panel"><div class="panel-head"><h2 id="chart-title">Doanh thu</h2></div><div class="panel-body"><div id="chart"></div><p class="hint" style="margin:8px 0 0">Tính theo ngày đặt vé, không gồm vé đã hủy.</p></div></div>
+  <div class="grid-2">
+    <div class="panel"><div class="panel-head"><h2>Chi tiết theo kỳ</h2></div>
+      <div class="table-wrap"><table class="table"><thead><tr><th>Kỳ</th><th class="num">Số vé</th><th class="num">Số ghế</th><th class="num">Doanh thu</th></tr></thead><tbody id="series"></tbody></table></div></div>
+    <div class="panel"><div class="panel-head"><h2>Theo phim</h2></div>
+      <div class="table-wrap"><table class="table"><thead><tr><th>Phim</th><th class="num">Ghế</th><th class="num">Doanh thu</th></tr></thead><tbody id="by-movie"></tbody></table></div></div>
+  </div>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+<script>adminLayout("revenue", "Báo cáo doanh thu");</script>
+<script src="../js/admin-revenue.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Chi tiết phim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="breadcrumb"><a href="movies.html">Phim</a> / <span id="crumb"></span></div>
+    <div id="msg"></div>
+    <div id="detail"></div>
+    <section class="section">
+      <h2>Đánh giá và bình luận</h2>
+      <div class="review-layout">
+        <div class="card"><div class="card-body" id="rating-summary"></div></div>
+        <div>
+          <div class="card" style="margin-bottom:20px"><div class="card-body">
+            <h3>Viết bình luận</h3>
+            <form id="comment-form">
+              <div id="comment-msg"></div>
+              <div class="field"><label>Điểm đánh giá</label><div class="star-input" id="star-input"></div></div>
+              <div class="field"><label for="c-name">Tên của bạn</label><input class="input" id="c-name" maxlength="100" required></div>
+              <div class="field"><label for="c-content">Nội dung</label><textarea class="input" id="c-content" maxlength="1000" required></textarea><span class="hint">Tối đa 1000 ký tự.</span></div>
+              <button class="btn btn-primary" type="submit">Gửi bình luận</button>
+            </form>
+          </div></div>
+          <div class="card"><div class="card-body"><div id="comments"></div><div id="comment-pages" class="pagination"></div></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script>renderLayout("movies");</script>
+  <script src="js/movie.js"></script>
+</body>
+</html>

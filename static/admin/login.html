@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Đăng nhập quản trị</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <div class="login-page">
+    <form class="login-card" id="login-form">
+      <span class="logo">CINEMA <span style="color:var(--brand)">ADMIN</span></span>
+      <p class="muted" style="margin:0 0 22px">Đăng nhập dành cho nhân viên và quản trị viên rạp.</p>
+      <div id="msg"></div>
+      <div class="field"><label for="username">Tên đăng nhập</label><input class="input" id="username" autocomplete="username" required></div>
+      <div class="field"><label for="password">Mật khẩu</label><input class="input" id="password" type="password" autocomplete="current-password" required></div>
+      <button class="btn btn-primary btn-lg btn-block" type="submit" id="submit">Đăng nhập</button>
+      <p class="small muted" style="margin:18px 0 0"><a href="/">Quay lại trang khách hàng</a></p>
+    </form>
+  </div>
+  <script src="../js/common.js"></script>
+  <script>
+    // Đã đăng nhập rồi thì vào thẳng dashboard
+    if (localStorage.getItem("admin_token")) location.href = "index.html";
+    document.getElementById("login-form").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const btn = document.getElementById("submit");
+      btn.disabled = true;
+      try {
+        const res = await api("/api/admin/login", {
+          method: "POST",
+          body: { username: document.getElementById("username").value.trim(), password: document.getElementById("password").value },
+        });
+        localStorage.setItem("admin_token", res.token);
+        localStorage.setItem("admin_info", JSON.stringify(res.admin));
+        location.href = "index.html";
+      } catch (e) {
+        showAlert(document.getElementById("msg"), e.message);
+        btn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

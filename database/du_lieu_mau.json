@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "timezone": "+07:00",
+    "note": "Dữ liệu mẫu đề 1"
+  },
+  "prices": {
+    "normal": 80000,
+    "vip": 120000
+  },
+  "rooms": [
+    {
+      "code": "P1",
+      "rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seats_per_row": 8,
+      "vip_rows": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "code": "P2",
+      "rows": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seats_per_row": 8,
+      "vip_rows": [
+        "E",
+        "F"
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "id": 1,
+      "title": "Mắt Bão Phương Nam",
+      "genre": "Hành động, Phiêu lưu",
+      "duration": 128,
+      "description": "Một đội cứu hộ ven biển chạy đua với cơn bão lớn nhất thập kỷ để đưa cả làng chài đến nơi an toàn.",
+      "poster": "posters/movie-1.svg"
+    },
+    {
+      "id": 2,
+      "title": "Hẹn Em Ngày Nắng",
+      "genre": "Tình cảm",
+      "duration": 112,
+      "description": "Hai người xa lạ gặp nhau trên chuyến xe khách Sài Gòn – Đà Lạt và hẹn gặp lại sau đúng một năm.",
+      "poster": "posters/movie-2.svg"
+    },
+    {
+      "id": 3,
+      "title": "Ngôi Nhà Số 13",
+      "genre": "Kinh dị",
+      "duration": 98,
+      "description": "Gia đình trẻ dọn về căn nhà cổ giá rẻ bất thường, và những tiếng gõ cửa lúc nửa đêm bắt đầu.",
+      "poster": "posters/movie-3.svg"
+    },
+    {
+      "id": 4,
+      "title": "Chú Mèo Phi Hành Gia",
+      "genre": "Hoạt hình, Gia đình",
+      "duration": 95,
+      "description": "Mèo Mướp vô tình lên tàu vũ trụ và phải tìm đường về nhà trước bữa tối.",
+      "poster": "posters/movie-4.svg"
+    },
+    {
+      "id": 5,
+      "title": "Đường Về Bản Mây",
+      "genre": "Tâm lý",
+      "duration": 120,
+      "description": "Cô giáo trẻ lên vùng cao dạy học và tìm lại ý nghĩa của nghề giữa mùa lúa chín.",
+      "poster": "posters/movie-5.svg"
+    },
+    {
+      "id": 6,
+      "title": "Biệt Đội Bánh Mì",
+      "genre": "Hài",
+      "duration": 105,
+      "description": "Bốn người bán bánh mì ở cùng một con hẻm hợp sức chống lại chuỗi cửa hàng khổng lồ.",
+      "poster": "posters/movie-6.svg"
+    },
+    {
+      "id": 7,
+      "title": "Ký Ức Sao Băng",
+      "genre": "Khoa học viễn tưởng",
+      "duration": 135,
+      "description": "Năm 2089, một kỹ sư có thể xem lại ký ức của người khác và phát hiện bí mật của chính mình.",
+      "poster": "posters/movie-7.svg"
+    },
+    {
+      "id": 8,
+      "title": "Vụ Án Phố Cổ",
+      "genre": "Trinh thám",
+      "duration": 118,
+      "description": "Thám tử về hưu bị kéo vào vụ mất tích bí ẩn giữa lòng phố cổ Hội An mùa đèn lồng.",
+      "poster": "posters/movie-8.svg"
+    }
+  ],
+  "showtimes": [
+    {
+      "id": 1,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "id": 2,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-01T10:00:00+07:00"
+    },
+    {
+      "id": 3,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-01T13:00:00+07:00"
+    },
+    {
+      "id": 4,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-01T14:00:00+07:00"
+    },
+    {
+      "id": 5,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-01T16:30:00+07:00"
+    },
+    {
+      "id": 6,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-01T17:30:00+07:00"
+    },
+    {
+      "id": 7,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-01T19:00:00+07:00"
+    },
+    {
+      "id": 8,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-01T20:15:00+07:00"
+    },
+    {
+      "id": 9,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-01T21:30:00+07:00"
+    },
+    {
+      "id": 10,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-02T09:00:00+07:00"
+    },
+    {
+      "id": 11,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-02T10:00:00+07:00"
+    },
+    {
+      "id": 12,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-02T13:00:00+07:00"
+    },
+    {
+      "id": 13,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-02T14:00:00+07:00"
+    },
+    {
+      "id": 14,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-02T16:30:00+07:00"
+    },
+    {
+      "id": 15,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-02T17:30:00+07:00"
+    },
+    {
+      "id": 16,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-02T19:00:00+07:00"
+    },
+    {
+      "id": 17,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-02T20:15:00+07:00"
+    },
+    {
+      "id": 18,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-02T21:30:00+07:00"
+    },
+    {
+      "id": 19,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-03T09:00:00+07:00"
+    },
+    {
+      "id": 20,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-03T10:00:00+07:00"
+    },
+    {
+      "id": 21,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-03T13:00:00+07:00"
+    },
+    {
+      "id": 22,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-03T14:00:00+07:00"
+    },
+    {
+      "id": 23,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-03T16:30:00+07:00"
+    },
+    {
+      "id": 24,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-03T17:30:00+07:00"
+    },
+    {
+      "id": 25,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-03T19:00:00+07:00"
+    },
+    {
+      "id": 26,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-03T20:15:00+07:00"
+    },
+    {
+      "id": 27,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-03T21:30:00+07:00"
+    },
+    {
+      "id": 28,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-04T09:00:00+07:00"
+    },
+    {
+      "id": 29,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-04T10:00:00+07:00"
+    },
+    {
+      "id": 30,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-04T13:00:00+07:00"
+    },
+    {
+      "id": 31,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-04T14:00:00+07:00"
+    },
+    {
+      "id": 32,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-04T16:30:00+07:00"
+    },
+    {
+      "id": 33,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-04T17:30:00+07:00"
+    },
+    {
+      "id": 34,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-04T19:00:00+07:00"
+    },
+    {
+      "id": 35,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-04T20:15:00+07:00"
+    },
+    {
+      "id": 36,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-04T21:30:00+07:00"
+    },
+    {
+      "id": 37,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-05T09:00:00+07:00"
+    },
+    {
+      "id": 38,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-05T10:00:00+07:00"
+    },
+    {
+      "id": 39,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-05T13:00:00+07:00"
+    },
+    {
+      "id": 40,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-05T14:00:00+07:00"
+    },
+    {
+      "id": 41,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-05T16:30:00+07:00"
+    },
+    {
+      "id": 42,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-05T17:30:00+07:00"
+    },
+    {
+      "id": 43,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-05T19:00:00+07:00"
+    },
+    {
+      "id": 44,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-05T20:15:00+07:00"
+    },
+    {
+      "id": 45,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-05T21:30:00+07:00"
+    },
+    {
+      "id": 46,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-06T09:00:00+07:00"
+    },
+    {
+      "id": 47,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-06T10:00:00+07:00"
+    },
+    {
+      "id": 48,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-06T13:00:00+07:00"
+    },
+    {
+      "id": 49,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-06T14:00:00+07:00"
+    },
+    {
+      "id": 50,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-06T16:30:00+07:00"
+    },
+    {
+      "id": 51,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-06T17:30:00+07:00"
+    },
+    {
+      "id": 52,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-06T19:00:00+07:00"
+    },
+    {
+      "id": 53,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-06T20:15:00+07:00"
+    },
+    {
+      "id": 54,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-06T21:30:00+07:00"
+    },
+    {
+      "id": 55,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-07T09:00:00+07:00"
+    },
+    {
+      "id": 56,
+      "movie_id": 2,
+      "room": "P2",
+      "start_time": "2026-12-07T10:00:00+07:00"
+    },
+    {
+      "id": 57,
+      "movie_id": 3,
+      "room": "P1",
+      "start_time": "2026-12-07T13:00:00+07:00"
+    },
+    {
+      "id": 58,
+      "movie_id": 4,
+      "room": "P2",
+      "start_time": "2026-12-07T14:00:00+07:00"
+    },
+    {
+      "id": 59,
+      "movie_id": 5,
+      "room": "P1",
+      "start_time": "2026-12-07T16:30:00+07:00"
+    },
+    {
+      "id": 60,
+      "movie_id": 6,
+      "room": "P2",
+      "start_time": "2026-12-07T17:30:00+07:00"
+    },
+    {
+      "id": 61,
+      "movie_id": 7,
+      "room": "P1",
+      "start_time": "2026-12-07T19:00:00+07:00"
+    },
+    {
+      "id": 62,
+      "movie_id": 8,
+      "room": "P2",
+      "start_time": "2026-12-07T20:15:00+07:00"
+    },
+    {
+      "id": 63,
+      "movie_id": 1,
+      "room": "P1",
+      "start_time": "2026-12-07T21:30:00+07:00"
+    }
+  ]
+}

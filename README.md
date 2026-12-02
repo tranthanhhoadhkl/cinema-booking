@@ -197,6 +197,3 @@ Mã lỗi: 400 dữ liệu không hợp lệ về nghiệp vụ, 401 chưa đăn
 | Không có suất chiếu để đặt | Lịch mẫu đã qua. Chạy `python scripts/init_db.py --shift-to-today`. |
 | `Address already in use` | Cổng 8000 đang bận. Chạy `uvicorn app.main:app --reload --port 8001`. |
 
-## 7. Đưa lên Internet
-
-Xem [DEPLOY.md](DEPLOY.md).
